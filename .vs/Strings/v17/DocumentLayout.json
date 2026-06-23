@@ -13,7 +13,7 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 604,
+          "DockedWidth": 461,
           "SelectedChildIndex": 3,
           "Children": [
             {
@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "Strings\\Strings.cpp",
               "ToolTip": "D:\\Dev\\Strings\\Strings\\Strings\\Strings.cpp",
               "RelativeToolTip": "Strings\\Strings.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAEkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-06-22T23:51:21.183Z",
               "EditorCaption": ""
@@ -44,7 +44,7 @@
           ]
         },
         {
-          "DockedWidth": 878,
+          "DockedWidth": 757,
           "SelectedChildIndex": -1,
           "Children": [
             {
